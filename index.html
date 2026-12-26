@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon laboratoire iOS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Mon laboratoire iOS</h1>
+    <p>Bienvenue dans mon environnement de test.</p>
+    <p id="status">Page chargée avec succès.</p>
+    <button onclick="document.getElementById('status').textContent =
+      'Interaction enregistrée !'">
+      Tester l'interaction
+    </button>
+  </div>
+</body>
+</html>
